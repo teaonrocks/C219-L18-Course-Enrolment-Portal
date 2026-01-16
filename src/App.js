@@ -1,25 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import { Routes, Route } from "react-router-dom";
+import Home from "./Home";
+import Diploma from "./Diploma.jsx";
+import Diplomas from "./Diplomas.jsx";
+import Module from "./Module.jsx";
+import Registration from "./Registration.jsx";
+import Breadcrumbs from "./Breadcrumbs.jsx";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+	return (
+		<div className="App">
+			<Breadcrumbs />
+			<Routes>
+				<Route path="/" element={<Home />} />
+				<Route path="/diplomas" element={<Diplomas />} />
+				<Route path="/diploma/:code" element={<Diploma />} />
+				<Route path="/diploma/:code/registration" element={<Registration />} />
+				<Route path="/diploma/:code/:moduleCode" element={<Module />} />
+			</Routes>
+		</div>
+	);
 }
 
 export default App;

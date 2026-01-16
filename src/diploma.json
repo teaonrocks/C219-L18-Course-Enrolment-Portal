@@ -1,0 +1,818 @@
+[
+    {
+        "name": "Diploma in Applied AI & Analytics",
+        "code": "R13",
+        "description": "Prepare for AI and analytics skillsets through software application development to solve real-world problems. Master AI principles, cutting-edge algorithms and data analytics techniques.",
+        "modules": [
+            {
+                "name": "Innovation and Practice",
+                "code": "G121",
+                "description": "Foundational module on innovation mindset.",
+                "type": "General"
+            },
+            {
+                "name": "Singapore, the World and I",
+                "code": "G123",
+                "description": "Explores Singapore's role in the global context.",
+                "type": "General"
+            },
+            {
+                "name": "Effective Workplace Communication",
+                "code": "G124",
+                "description": "Enhances professional communication skills.",
+                "type": "General"
+            },
+            {
+                "name": "Critical Thinking and Problem Solving Skills",
+                "code": "G125",
+                "description": "Analytical problem solving.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Personal Growth I)",
+                "code": "G131",
+                "description": "Career and life planning series.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Future-Ready I)",
+                "code": "G132",
+                "description": "Career readiness skills.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Personal Growth II)",
+                "code": "G133",
+                "description": "Advanced personal growth.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Future-Ready II)",
+                "code": "G134",
+                "description": "Industry networking and career strategies.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Impact",
+                "code": "G135",
+                "description": "Capstone for personal and social impact.",
+                "type": "General"
+            },
+            {
+                "name": "Programming Fundamentals I",
+                "code": "C110",
+                "description": "Introductory programming and logic.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Introduction to Business Process and Automation",
+                "code": "C112",
+                "description": "Business workflows and automation basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Development Process",
+                "code": "C206",
+                "description": "SDLC and Agile methodologies.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Database Systems",
+                "code": "C207",
+                "description": "Relational databases and SQL.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Programming Fundamentals II",
+                "code": "C210",
+                "description": "Advanced coding and data structures.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Operating Systems and Networking",
+                "code": "C227",
+                "description": "OS architecture and computer networking.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Data Wrangling and Automation",
+                "code": "C230",
+                "description": "Data cleaning and automated ETL processes.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Security and Management",
+                "code": "C235",
+                "description": "Cybersecurity and IT governance basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Application Development",
+                "code": "C237",
+                "description": "Full-stack application creation.",
+                "type": "Discipline"
+            },
+            {
+                "name": "AI Essentials and Innovations",
+                "code": "C240",
+                "description": "Core AI concepts and tech trends.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Data Analytics with GenAI",
+                "code": "C245",
+                "description": "Data analysis using Generative AI.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Testing and Analytics",
+                "code": "C339",
+                "description": "Quality assurance and performance metrics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Deep Learning for Visual Intelligence",
+                "code": "C384",
+                "description": "Neural networks for computer vision.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Machine Learning for Predictive Analytics",
+                "code": "C387",
+                "description": "Predictive modeling algorithms.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Applied Large Language Models",
+                "code": "C388",
+                "description": "Implementation and fine-tuning of LLMs.",
+                "type": "Discipline"
+            },
+            {
+                "name": "AI Solution Design and Implementation",
+                "code": "C389",
+                "description": "End-to-end AI system deployment.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Rapid App Development",
+                "code": "C392",
+                "description": "Quick prototyping for business solutions.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Mathematics for Computing",
+                "code": "E123",
+                "description": "Foundational math for AI and computing.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Project",
+                "code": "C300",
+                "description": "Final year industry-based project.",
+                "type": "Industry Orientation"
+            },
+            {
+                "name": "Industry Immersion Programme",
+                "code": "C935",
+                "description": "Local or overseas industry internship.",
+                "type": "Industry Orientation"
+            }
+        ]
+    },
+    {
+        "name": "Diploma in Cybersecurity & Digital Forensics",
+        "code": "R55",
+        "description": "Master the art of cyber defence and respond to threats. Secure IT & OT systems, analyze malware, and perform forensics.",
+        "modules": [
+            {
+                "name": "Innovation and Practice",
+                "code": "G121",
+                "description": "Innovation mindset.",
+                "type": "General"
+            },
+            {
+                "name": "Singapore, the World and I",
+                "code": "G123",
+                "description": "Global/local civic awareness.",
+                "type": "General"
+            },
+            {
+                "name": "Effective Workplace Communication",
+                "code": "G124",
+                "description": "Professional communication.",
+                "type": "General"
+            },
+            {
+                "name": "Critical Thinking and Problem Solving Skills",
+                "code": "G125",
+                "description": "Analytical thinking.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Personal Growth I)",
+                "code": "G131",
+                "description": "Personal development.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Future-Ready I)",
+                "code": "G132",
+                "description": "Career readiness.",
+                "type": "General"
+            },
+            {
+                "name": "Programming Fundamentals I",
+                "code": "C110",
+                "description": "Intro coding.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Introduction to Business Process and Automation",
+                "code": "C112",
+                "description": "Automation basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Development Process",
+                "code": "C206",
+                "description": "SDLC.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Database Systems",
+                "code": "C207",
+                "description": "Data management.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Programming Fundamentals II",
+                "code": "C210",
+                "description": "Advanced coding.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Operating Systems and Networking",
+                "code": "C227",
+                "description": "OS and network protocols.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Cloud Computing Essentials",
+                "code": "C229",
+                "description": "Cloud foundations.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Security and Management",
+                "code": "C235",
+                "description": "Cybersecurity core.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Application Development",
+                "code": "C237",
+                "description": "App building.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Digital Forensics and Malware Analysis",
+                "code": "C331",
+                "description": "Investigation techniques.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Network Security",
+                "code": "C335",
+                "description": "Defending network environments.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Security Design and Architecture",
+                "code": "C350",
+                "description": "Secure system blueprints.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Application Security",
+                "code": "C371",
+                "description": "Protecting software layers.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Ethical Hacking",
+                "code": "C374",
+                "description": "Vulnerability assessment.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Governance, Risk & Compliance and Data Protection",
+                "code": "C376",
+                "description": "Legal/policy frameworks.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Threat Hunting and Incident Response",
+                "code": "C377",
+                "description": "Active threat detection.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Computer System Security",
+                "code": "C386",
+                "description": "Host-based security.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Mathematics for Computing",
+                "code": "E123",
+                "description": "Logic/discrete math.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Project",
+                "code": "C300",
+                "description": "Capstone project.",
+                "type": "Industry Orientation"
+            },
+            {
+                "name": "Industry Immersion Programme",
+                "code": "C935",
+                "description": "Internship.",
+                "type": "Industry Orientation"
+            }
+        ]
+    },
+    {
+        "name": "Diploma in Information Technology",
+        "code": "R47",
+        "description": "Equips students with in-demand skills in software development, IT solutions management, and business digitalisation.",
+        "modules": [
+            {
+                "name": "Innovation and Practice",
+                "code": "G121",
+                "description": "Innovation mindset.",
+                "type": "General"
+            },
+            {
+                "name": "Singapore, the World and I",
+                "code": "G123",
+                "description": "Civic awareness.",
+                "type": "General"
+            },
+            {
+                "name": "Effective Workplace Communication",
+                "code": "G124",
+                "description": "Communication.",
+                "type": "General"
+            },
+            {
+                "name": "Critical Thinking and Problem Solving Skills",
+                "code": "G125",
+                "description": "Problem solving.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Personal Growth I)",
+                "code": "G131",
+                "description": "Life planning.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Future-Ready I)",
+                "code": "G132",
+                "description": "Job readiness.",
+                "type": "General"
+            },
+            {
+                "name": "Programming Fundamentals I",
+                "code": "C110",
+                "description": "Intro coding.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Introduction to Business Processes and Automation",
+                "code": "C112",
+                "description": "Workflow automation.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Development Process",
+                "code": "C206",
+                "description": "SDLC.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Database Systems",
+                "code": "C207",
+                "description": "SQL.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Programming Fundamentals II",
+                "code": "C210",
+                "description": "Advanced code.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Operating Systems and Networking",
+                "code": "C227",
+                "description": "OS/Networks.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Security and Management",
+                "code": "C235",
+                "description": "Security basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Application Development",
+                "code": "C237",
+                "description": "App development.",
+                "type": "Discipline"
+            },
+            {
+                "name": "AI Essentials and Innovations",
+                "code": "C240",
+                "description": "Applied AI.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Mathematics for Computing",
+                "code": "E123",
+                "description": "Computing math.",
+                "type": "Discipline"
+            },
+            {
+                "name": "UI/UX Design for Apps",
+                "code": "C218",
+                "description": "User experience.",
+                "type": "Major"
+            },
+            {
+                "name": "Data Intelligence and Visualisation",
+                "code": "C245",
+                "description": "Visualizing insights.",
+                "type": "Major"
+            },
+            {
+                "name": "Fundamentals of Design",
+                "code": "C257",
+                "description": "Aesthetic foundations.",
+                "type": "Major"
+            },
+            {
+                "name": "DevOps Essentials",
+                "code": "C270",
+                "description": "CI/CD pipelines.",
+                "type": "Major"
+            },
+            {
+                "name": "Cloud Application Development",
+                "code": "C304",
+                "description": "Developing for cloud.",
+                "type": "Major"
+            },
+            {
+                "name": "Software Testing and Analytics",
+                "code": "C339",
+                "description": "QA.",
+                "type": "Major"
+            },
+            {
+                "name": "Mobile App Development",
+                "code": "C346",
+                "description": "Native/Hybrid apps.",
+                "type": "Major"
+            },
+            {
+                "name": "Portfolio Development",
+                "code": "C390",
+                "description": "Professional showcase.",
+                "type": "Major"
+            },
+            {
+                "name": "Project",
+                "code": "C300",
+                "description": "Final project.",
+                "type": "Industry Orientation"
+            },
+            {
+                "name": "Industry Immersion Programme",
+                "code": "C935",
+                "description": "Internship.",
+                "type": "Industry Orientation"
+            }
+        ]
+    },
+    {
+        "name": "Diploma in Enterprise Cloud Computing & Management",
+        "code": "R12",
+        "description": "Focused on Cloud Computing, IT Infrastructure Management, platform systems scripting, and automation.",
+        "modules": [
+            {
+                "name": "Innovation and Practice",
+                "code": "G121",
+                "description": "Innovation skills.",
+                "type": "General"
+            },
+            {
+                "name": "Programming Fundamentals I",
+                "code": "C110",
+                "description": "Coding basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Introduction to Business Process and Automation",
+                "code": "C112",
+                "description": "Workflows.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Development Process",
+                "code": "C206",
+                "description": "SDLC.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Operating Systems and Networking",
+                "code": "C227",
+                "description": "Network foundations.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Systems Administration",
+                "code": "C228",
+                "description": "Managing servers.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Cloud Computing Essentials",
+                "code": "C229",
+                "description": "Cloud foundations.",
+                "type": "Discipline"
+            },
+            {
+                "name": "DevOps Essentials",
+                "code": "C270",
+                "description": "CI/CD pipelines.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Cloud Architecting and Administration",
+                "code": "C320",
+                "description": "Cloud solutions.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Infrastructure as Code",
+                "code": "C321",
+                "description": "Automated provisioning.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Cloud Data Centre Management",
+                "code": "C322",
+                "description": "DCM basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Internetworking",
+                "code": "C326",
+                "description": "Advanced networking.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Intelligent Networks",
+                "code": "C328",
+                "description": "Network automation.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Linux Administration and Containerisation",
+                "code": "C330",
+                "description": "Docker/Kubernetes.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Service and AI Operations",
+                "code": "C381",
+                "description": "AIOps.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Project",
+                "code": "C300",
+                "description": "Final project.",
+                "type": "Industry Orientation"
+            },
+            {
+                "name": "Industry Immersion Programme",
+                "code": "C935",
+                "description": "Internship.",
+                "type": "Industry Orientation"
+            }
+        ]
+    },
+    {
+        "name": "Diploma in Financial Technology",
+        "code": "R18",
+        "description": "Prepares students to meet robust and ever-changing needs in the world of FinTech, from banking systems to blockchain.",
+        "modules": [
+            {
+                "name": "Innovation and Practice",
+                "code": "G121",
+                "description": "Innovation basics.",
+                "type": "General"
+            },
+            {
+                "name": "Programming Fundamentals I",
+                "code": "C110",
+                "description": "Coding foundations.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Introduction to Business Process and Automation",
+                "code": "C112",
+                "description": "Workflows.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Development Process",
+                "code": "C206",
+                "description": "SDLC.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Database Systems",
+                "code": "C207",
+                "description": "Data management.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Programming Fundamentals II",
+                "code": "C210",
+                "description": "Advanced coding.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Security and Management",
+                "code": "C235",
+                "description": "Cybersecurity basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Application Development",
+                "code": "C237",
+                "description": "App creation.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Financial Technologies",
+                "code": "C241",
+                "description": "FinTech ecosystem.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Project Management",
+                "code": "C303",
+                "description": "Managing projects.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Payment Technologies",
+                "code": "C372",
+                "description": "Digital payment systems.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Banking Processes and Technology",
+                "code": "C382",
+                "description": "Core banking automation.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Blockchain and Smart Contracts",
+                "code": "C383",
+                "description": "Distributed ledgers.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Mathematics for Computing",
+                "code": "E123",
+                "description": "Logic/Stat math.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Project",
+                "code": "C300",
+                "description": "Capstone.",
+                "type": "Industry Orientation"
+            },
+            {
+                "name": "Industry Immersion Programme",
+                "code": "C935",
+                "description": "Internship.",
+                "type": "Industry Orientation"
+            }
+        ]
+    },
+    {
+        "name": "Common ICT Programme",
+        "code": "R58",
+        "description": "Foundational first year allowing students to explore various ICT disciplines before choosing a specific diploma.",
+        "modules": [
+            {
+                "name": "Innovation and Practice",
+                "code": "G121",
+                "description": "Innovation skills.",
+                "type": "General"
+            },
+            {
+                "name": "Singapore, the World and I",
+                "code": "G123",
+                "description": "Civic awareness.",
+                "type": "General"
+            },
+            {
+                "name": "Effective Workplace Communication",
+                "code": "G124",
+                "description": "Communication.",
+                "type": "General"
+            },
+            {
+                "name": "Critical Thinking and Problem Solving Skills",
+                "code": "G125",
+                "description": "Analytical skills.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Personal Growth I)",
+                "code": "G131",
+                "description": "Career guidance.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Life (Future-Ready I)",
+                "code": "G132",
+                "description": "Job market prep.",
+                "type": "General"
+            },
+            {
+                "name": "Designing Your Impact",
+                "code": "G135",
+                "description": "Final personal project.",
+                "type": "General"
+            },
+            {
+                "name": "Programming Fundamentals I",
+                "code": "C110",
+                "description": "Intro coding.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Introduction to Business Process and Automation",
+                "code": "C112",
+                "description": "Process automation.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Software Development Process",
+                "code": "C206",
+                "description": "SDLC.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Database Systems",
+                "code": "C207",
+                "description": "SQL basics.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Programming Fundamentals II",
+                "code": "C210",
+                "description": "Advanced code logic.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Operating Systems and Networking",
+                "code": "C227",
+                "description": "Basic OS/Networks.",
+                "type": "Discipline"
+            },
+            {
+                "name": "IT Security and Management",
+                "code": "C235",
+                "description": "Security awareness.",
+                "type": "Discipline"
+            },
+            {
+                "name": "Mathematics for Computing",
+                "code": "E123",
+                "description": "Foundational math.",
+                "type": "Discipline"
+            }
+        ]
+    }
+]
